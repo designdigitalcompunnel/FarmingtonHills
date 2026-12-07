@@ -1,0 +1,317 @@
+
+
+:root {
+  --c-leaf: #2C934E;
+  --c-brown: #794322;
+  --c-alert: #FFD24A;
+}
+.header, .header.is-solid {
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(28,63,43,.14);
+}
+.header .nav-top > a, .header .nav-toggle, .header .icon-btn, .header .burger {color:var(--c-brand-deep)}
+.header .icon-btn:not(.passive-icon):hover {background:var(--c-ice)}
+.header .logo .hpc-mark, .footer .logo .hpc-mark {width: min(246px, 43vw);height:auto}
+.passive-icon, .passive-icon:hover {cursor:default;pointer-events:none;transform:none}
+.header .passive-icon {border:1px solid var(--c-line)}
+.footer {background:var(--c-beige)}
+.footer-news .newsletter {justify-content:flex-end}
+.announce {background:#FFF2CB}
+.ann:first-of-type > span {color:var(--c-brown)}
+.hero-slide video {width:100%;height:100%;object-fit:cover;display:block}
+.hero-overlay {
+  background:linear-gradient(90deg,rgba(9,45,23,.88),rgba(18,78,39,.72) 43%,rgba(24,101,51,.17) 77%),
+    linear-gradient(0deg,rgba(12,48,29,.76),transparent 32%);
+}
+.hero .btn-solid {background:var(--c-gold);color:var(--c-brand-ink)}
+.hero-credit {color:#fff}
+.hero-pause {background:rgba(16,51,31,.84);color:#fff}
+.hero .btn--ghost {background:rgba(16,51,31,.55);color:#fff}
+.hero .btn--ghost:hover {background:var(--c-brand-deep);color:#fff}
+#visit-guides {background:var(--c-green-bg)}
+.route-legend a {text-decoration:underline;text-underline-offset:3px}
+.route-side .btn {margin-top:20px}
+.ig-item:focus-visible .ig-ov {opacity:1}
+.ig-ov {background:linear-gradient(transparent,rgba(9,43,24,.92));color:#fff}
+.stop-card {opacity:1}
+.stop-shot .credit {background:rgba(21,49,33,.92);border-radius:4px;padding:2px 5px}
+.stop-card:focus-within {transform:none}
+.stop-card .stop-cta {row-gap:8px}
+#historic-stadium .stop-num {background:var(--c-brown)}
+.park-amenities {display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}
+.park-amenities li {background:var(--c-ice);color:var(--c-brand-deep);padding:4px 8px;border-radius:20px;font-size:var(--type-label);font-weight:700}
+.park-filter {margin-top:16px}
+.park-filter label {display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.park-filter select {font:inherit;font-size:14px;width:100%;min-height:40px;padding:7px 10px;border:1px solid var(--c-line);border-radius:4px;background:#fff;color:var(--c-ink)}
+.park-filter #parkCount {font-size:12px;margin-top:7px}
+.journey-intro .crumb a {color:#fff;text-decoration:underline;text-underline-offset:3px}
+.journey-intro .jump a {font-size:12px}
+.journey-intro .jump {gap:6px 12px;margin-top:11px}
+.journey-intro .scroll-cue {margin-top:12px}
+.park-map-world {position:absolute;left:0;top:0;cursor:grab;touch-action:pan-y}
+.park-map-world img {width:100%;height:100%;object-fit:fill;user-select:none;pointer-events:none}
+.is-panning .park-map-world {cursor:grabbing}
+.park-pin {position:absolute;translate:-50% -50%;z-index:1;width:34px;height:34px;display:grid;place-items:center;
+  border:2px solid #fff;border-radius:50%;background:var(--c-gold);color:var(--c-brand-ink);font-weight:800;box-shadow:0 2px 8px #15251a}
+.park-pin.is-active {background:var(--c-brand);color:#fff;z-index:2}
+.park-pin:focus-visible,.park-map-controls button:focus-visible {outline:3px solid var(--c-gold);outline-offset:2px}
+.park-map-controls {display:grid;position:absolute;z-index:7;right:14px;top:14px;overflow:hidden;border-radius:7px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.park-map-controls button {width:36px;height:36px;background:#fff;color:var(--c-brand-deep);font-size:20px;line-height:1}
+.park-map-controls button + button {border-top:1px solid var(--c-line)}
+.park-map-controls button:disabled {color:#66746a}
+#homeMap, #map {overflow:hidden;background-color:var(--c-brand-deep);background-image:none;background-size:cover;background-position:center}
+[hidden] {display:none!important}
+@media (max-width:1100px) {
+  .nav-open .header .nav-top > a, .nav-open .header .nav-toggle {color:var(--c-brand-deep)}
+  .nav-open #nav {background:#fff}
+}
+@media (max-width:860px) {
+  .footer-news .newsletter {justify-content:flex-start}
+  .journey-intro {top:18px;right:54px;padding:15px;max-height:calc(100% - 72px);overflow:auto}
+  .journey-intro .jump {gap:5px 11px}
+  .journey-intro > p {margin-top:8px}
+  .journey-intro .scroll-cue {font-size:10px}
+  .park-filter {margin-top:10px}
+  .stop-cta {margin-top:10px}
+}
+@media (max-width:520px) {
+  .hero-overlay {background:linear-gradient(90deg,rgba(9,45,23,.88),rgba(18,78,39,.64)),linear-gradient(0deg,rgba(12,48,29,.65),transparent 32%)}
+  .header .container {gap:5px}
+  .header-right {gap:2px;margin-left:auto}
+  .header .icon-btn {width:34px;height:34px}
+  .stop-body {padding:14px}
+  .stop-shot {height:110px}
+}
+.nav-open .header, .nav-open .header.is-solid {background:#fff}
+.no-js .journey-map {position:relative;top:var(--header-h)}
+.no-js .step {min-height:0;padding:18px 0;justify-content:center}
+.no-js .step .container {justify-content:center}
+.no-js .step--intro,.no-js .park-filter,.no-js .scroll-cue {display:none}
+
+/* Display typography follows the Conservancy wordmark. */
+.hero-title, .sec-title, #mapTitle, .stop-name, .journey-outro h2, .involve h3, .footer-news h2 {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: normal;
+}
+#uses .cat-card {background: transparent; border-color: #8B9B91}
+#uses .cat-card .cat-icon {color: var(--c-brand)}
+#uses .cat-card:hover, #uses .cat-card:focus-visible {border-color: var(--c-brand)}
+
+/* The solid green section anchors the support cards near the end of the homepage. */
+#support {background: var(--c-brand)}
+#support .sec-title, #support .sec-sub {color: #fff}
+
+/* Add a small color lift to photography and footage without affecting text or the map. */
+.hero-slide video,
+.slide3d img, .ig-item img,
+.visit-card-image img, .involve img, .stop-shot img {
+  filter: saturate(1.10);
+}
+.event-card .thumb img {filter: saturate(1.17) contrast(1.025)}
+
+.visit-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--t-base) var(--ease);
+}
+.visit-card-image {overflow: hidden;aspect-ratio: 8 / 5;background: var(--c-ice)}
+.visit-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-base) var(--ease);
+}
+.visit-card h3 {
+  padding: 17px 18px;
+  font-size: var(--type-card-title);
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--c-brand);
+}
+.visit-card:hover, .visit-card:focus-visible {box-shadow: var(--shadow-md)}
+.visit-card:hover img {transform: scale(1.04)}
+.visit-card:hover h3, .visit-card:focus-visible h3 {text-decoration: underline;text-underline-offset: 4px}
+
+.tip-group h3 {
+  font-size: var(--type-card-title);
+  text-transform: none;
+  letter-spacing: normal;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--c-line);
+}
+.tip-group--do h3, .tip-group--do svg {color: var(--c-brand)}
+.tip-group--avoid h3, .tip-group--avoid svg {color: var(--c-err)}
+@media (max-width: 680px) {
+  .tips-cols {gap: 24px}
+}
+
+@media (max-width: 360px) {
+  :root {--type-section-title: 25px}
+  #uses .cat-card {padding-inline: 6px}
+  #uses .cat-card h3 {font-size: 18px}
+}
+
+.event-action.event-note {text-decoration: none}
+.ann .is-unlinked {text-decoration: none}
+#support [id], #mission, #social-links, #footer {scroll-margin-top: calc(var(--header-h) + 16px)}
+
+
+
+:root {
+  --c-brand:#08783D;
+  --c-brand-deep:#004B2B;
+  --c-brand-ink:#083B24;
+  --c-gold:#A4CF45;
+  --c-gold-deep:#6E8F25;
+  --c-marker:#B8E45A;
+  --c-link:#08783D;
+  --c-ink:#1A2A22;
+  --c-ink-strong:#0F2419;
+  --c-body:#33483C;
+  --c-muted:#5C6E64;
+  --c-line:#D7E2DA;
+  --c-cream:#FBFDFB;
+  --c-beige:#F5FAF6;
+  --c-green-bg:#EEF8F1;
+  --c-blue-bg:#F3FAF5;
+  --c-snow:#F7FBF8;
+  --c-ice:#E5F5EB;
+  --font-display:'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+.header, .header.is-solid {background:#fff; box-shadow:0 1px 0 rgba(0,75,43,.12)}
+.header .nav-top > a, .header .nav-toggle, .header .icon-btn, .header .burger {color:var(--c-brand-deep)}
+.header .icon-btn:not(.passive-icon):hover {background:var(--c-ice)}
+.header .passive-icon, .header .passive-icon:hover {cursor:default;pointer-events:none;transform:none;border:1px solid var(--c-line)}
+.brand-logo {display:block; width:min(248px, 43vw); height:auto}
+.footer .brand-logo {width:min(258px, 45vw)}
+.hero-slide video {width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.16) contrast(1.03)}
+.hero-overlay {background:linear-gradient(90deg,rgba(0,60,35,.92),rgba(8,120,61,.70) 44%,rgba(8,120,61,.18) 78%), linear-gradient(0deg,rgba(0,54,32,.78),transparent 32%)}
+.hero-title,.sec-title,#mapTitle,.stop-name,.journey-outro h2,.involve h3,.footer-news h2,.event-title,.tip-group h3,.visit-card h3 {font-family:var(--font-display);font-weight:700;text-transform:none;letter-spacing:normal}
+.hero-kicker {color:#D1F07A}
+.hero .btn-solid, .header .btn--gold, .footer-news .btn, .nav-mobile-cta .btn {background:var(--c-brand); color:#fff}
+.hero .btn--ghost {background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.28)}
+.hero .btn--ghost:hover {background:rgba(255,255,255,.22)}
+.announce {background:#ECF9F1; border-bottom:1px solid #D7EEDC}
+#uses .cat-card {background:transparent; border-color:#AFC7B6}
+#uses .cat-card:hover, #uses .cat-card:focus-visible {border-color:var(--c-brand); box-shadow:var(--shadow-sm)}
+.slide3d img,.ig-item img,.visit-card-image img,.involve img,.stop-shot img,.event-card .thumb img {filter:saturate(1.14) contrast(1.03)}
+.route-map {background:var(--c-brand-deep)}
+.route-legend i, .mini-pin::before, .park-pin {background:var(--c-gold)}
+.nav-round.is-dark, .events-hint button:hover:not(:disabled), .btn--brand, .park-pin.is-active {background:var(--c-brand); border-color:var(--c-brand); color:#fff}
+#support {background:linear-gradient(135deg, var(--c-brand-deep), var(--c-brand))}
+#support .sec-title, #support .sec-sub {color:#fff}
+.involve > .reveal::after {background:linear-gradient(180deg,rgba(0,60,35,.08),rgba(0,60,35,.90))}
+.footer {background:var(--c-brand-deep); color:rgba(255,255,255,.86)}
+.footer a, .footer h2, .footer p, .footer address {color:inherit}
+.footer .footer-about, .footer .footer-addr, .footer .footer-fund {color:rgba(255,255,255,.78)}
+.footer-news {border-top:1px solid rgba(255,255,255,.12); border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-news .btn {background:#fff; color:var(--c-brand-deep)}
+.footer-bottom nav a {color:rgba(255,255,255,.84)}
+.header .btn--gold:hover, .footer-news .btn:hover, .nav-mobile-cta .btn:hover {background:var(--c-brand-deep)}
+.social-icon, .footer-social a {color:#fff}
+
+
+.is-unlinked {pointer-events:none; cursor:default}
+
+/* Farmington Hills refinement */
+:root{--type-label:14px;--c-gold:#F4B629;--c-gold-deep:#76500C;--c-leaf:#16A05D;--c-brown:#004B2B}
+.header .container{gap:16px}.header .brand-logo{width:clamp(140px,15vw,210px)}.header .nav{gap:2px}.header .nav-top>a{font-size:14px;text-transform:none;letter-spacing:0;padding:10px 3px 10px 8px}.header .nav-toggle{width:24px}.header-right{gap:4px;margin-left:0}.header .btn--gold{padding:0 14px;margin-left:4px}.header .nav-item.is-current .nav-top>a{color:#08783D}.header .nav-top>a::after{background:#08783D;left:8px}.header .nav-top>a:focus-visible,.header .icon-btn:focus-visible{outline-color:#08783D}.header .icon-btn{width:36px;height:36px}.header .nav-top>a.is-unlinked{pointer-events:auto}.header .nav-top>a.is-unlinked:hover{color:#08783D}
+.hero-overlay{background:linear-gradient(90deg,rgba(5,34,21,.88),rgba(4,55,31,.64) 45%,rgba(0,0,0,.12) 90%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 40%)}.hero-title{font-size:clamp(38px,5vw,68px);line-height:1.1;max-width:850px}.hero-lede{color:#fff}.hero .btn-solid{background:#F4B629;color:#14251A}.hero-kicker{color:#D5F080}.hero-credit,.hero-pause,.events-hint,.ann span,.route-note,.credit,.stop-kind,.park-filter #parkCount,.journey-intro .jump a,.journey-intro .scroll-cue{font-size:14px}.announce h2{border-right-color:#b9d5c2}.ann a{font-size:15px}.event-card{--event-accent:#08783D;--event-tint:#DDF3E5}.event-card--gold{--event-accent:#76500C;--event-tint:#FFF0C5}.event-card--clay{--event-accent:#004B2B;--event-tint:#E1EFE7}.event-category{color:var(--event-accent)!important}.footer .footer-cols h2,.footer .footer-cols a,.footer a,.footer h2{color:#fff}.footer a:hover{color:#D5F080}.footer-social :is(a,.social-icon){border-color:rgba(255,255,255,.35);color:#fff}.footer-bottom{border-color:rgba(255,255,255,.2)}.footer-bottom nav a{text-decoration-color:rgba(255,255,255,.5)}.footer .brand-logo{max-width:245px}.footer-powered img{background:#fff;border-radius:5px;padding:5px;height:44px}.footer .footer-fund{color:#e1eee5}.footer .footer-news .btn{color:#004B2B}.footer-about{max-width:360px}.hero-slide video,.hero-slide img{filter:saturate(1.12) contrast(1.02)}
+#homeMap,#map{background:#e3f1e7;background-image:none;overflow:hidden}.service-diagram{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 75% 15%,#f6fcf2,#dceee2 65%,#bcdac7);color:#004B2B}.service-diagram:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(26deg,transparent 0 85px,#fff9 86px 91px,transparent 92px 175px),repeating-linear-gradient(116deg,transparent 0 125px,#fff8 126px 132px,transparent 133px 250px);opacity:.65}.service-diagram .diagram-title{position:absolute;top:22px;left:25px;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.service-diagram .service-node{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;background:#fff;color:#004B2B;border:1px solid #a4c8b0;padding:9px 13px;border-radius:8px;box-shadow:0 5px 15px #004b2b20;font-size:14px;font-weight:600;white-space:nowrap}.service-node b{display:grid;place-items:center;width:27px;height:27px;background:#08783D;color:white;border-radius:50%;font-size:14px}.service-node.is-active{background:#004B2B;color:white;border-color:#004B2B}.service-node.is-active b{background:#F4B629;color:#004B2B}.service-node:focus-visible{outline:3px solid #08783D}.service-diagram .diagram-foot{position:absolute;bottom:16px;left:20px;font-size:14px;color:#004B2B;background:#fff;padding:5px 9px;border-radius:4px}.journey-map .service-diagram .diagram-title{top:18px}.journey-intro{background:#004b2bf2}.journey-intro .jump a{font-size:14px}.stop-card{opacity:1}.stop-shot img{object-position:center}.stop-shot .credit{font-size:12px}.stop-kind{color:#536c5b}.park-amenities li{font-size:14px}.stop-meta li{font-size:14px}.progress-rail button{font-size:14px}.map-attrib{color:#004B2B;background:#ffffffd9}.stop-body .stop-cta span{font-size:14px}.service-diagram .service-node:focus-visible{outline-offset:3px}
+@media(max-width:1100px){.header .container{gap:10px}.header .brand-logo{width:min(190px,39vw)}.header .nav-top>a{padding:12px 8px;font-size:16px}.header-right{margin-left:auto}.service-diagram .service-node{padding:6px 8px;font-size:12px}.service-diagram .service-node b{width:23px;height:23px}.journey-map .service-diagram .service-node{font-size:0;gap:0}.journey-map .service-diagram .diagram-title{display:none}}
+@media(max-width:520px){.header .brand-logo{width:min(150px,38vw)}.header .container{gap:4px}.header-right{gap:0}.header .icon-btn{width:31px;height:31px}.header .burger{width:35px}.service-diagram .service-node{font-size:0;gap:0}.service-diagram .diagram-title{font-size:12px}.journey-intro{top:15px;max-height:calc(100% - 55px);overflow:auto}.journey-intro .jump{gap:7px}.journey-intro .jump a{font-size:14px}}
+
+/* Header typography: regular navigation, bold current page, normal tracking. */
+.header .nav-top > a, .header .nav-menu a, .header .header-right .btn, .header .nav-mobile-cta .btn {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.header .nav-item.is-current .nav-top > a,
+.header .nav-top > a[aria-current="page"] {font-weight: 700;}
+.header .header-right .btn, .header .nav-mobile-cta .btn {font-weight: 600;}
+@media (max-width:1100px) { .header .nav-top > a, .header .nav-menu a {font-size:16px;} }
+
+/* Center the desktop navigation independently of the logo and utility widths. */
+@media (min-width:1101px) {
+  .header .container {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;}
+  .header .container > .logo {justify-self:start;}
+  .header .container > nav {margin:0;justify-self:center;}
+  .header .nav {margin:0;justify-content:center;}
+  .header .header-right {justify-self:end;margin:0;}
+}
+
+/* Logo-inspired display typography, limited to prominent page and section headings. */
+:root{--font-feature-heading:"Unbounded","Arial Black","Roboto",Arial,sans-serif;}
+.hero-title,.sec-title,#mapTitle,.journey-outro h2{
+  font-family:var(--font-feature-heading);font-weight:800;letter-spacing:-0.035em;text-transform:none;line-height:1.15;
+}
+.hero-title{font-size:clamp(32px,4.45vw,60px);max-width:960px;}
+.sec-title{font-size:clamp(26px,2.75vw,38px);overflow-wrap:break-word;}
+#mapTitle{font-size:clamp(26px,3.2vw,42px);}
+.journey-outro h2{font-size:clamp(24px,2.65vw,36px);}
+/* Keep Roboto on the compact UI, including all service card titles. */
+.stop-name,.event-title,.cat-card h3,.involve h3,.visit-card h3,.footer-news h2,.tip-group h3{font-family:"Roboto",Arial,sans-serif;}
+.section-photo{object-fit:cover;filter:saturate(1.12) contrast(1.025);}
+@media(max-width:520px){.hero-title{font-size:clamp(27px,7.1vw,36px)}.sec-title{font-size:clamp(24px,6.5vw,29px)}#mapTitle{font-size:clamp(25px,6.7vw,34px)}}
+
+/* Roundness update */
+:root{
+  --r-md:14px;
+  --r-lg:20px;
+}
+.btn,
+.hero .btn-solid,
+.hero .btn--ghost,
+.header .btn--gold,
+.footer-news .btn,
+.nav-mobile-cta .btn,
+.btn--brand,
+.btn--ink,
+.btn--line,
+.btn--gold{
+  border-radius:var(--r-full)!important;
+}
+.card,
+.event-card,
+.visit-card,
+.stop-card,
+.reveal,
+.cat-card,
+.stat,
+.callout,
+.cta-band,
+.announce,
+.ann,
+.search-hit,
+.journey-intro,
+.service-diagram .service-node,
+.park-filter select,
+.prose figure img,
+.split-img,
+.modal-card{
+  border-radius:14px;
+}
+
+/* Seamless wave-shaped footer edge on both pages. */
+.mountain-band + .footer { margin-top: -1px; }
+.mtn-layer svg path { fill: var(--c-brand-deep); }
+@keyframes drift { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+
+/* Decorative leaf motifs removed. Content photography retains the brand color lift. */
+.leaf-accent,.amenity-leaf{display:none!important}
+
+/* Compunnel white wordmark: sits on the dark footer, so drop the white badge background used for the colour logo */
+.footer-powered img[src$="compunnel-white.svg"]{background:none;padding:0;border-radius:0;height:44px;width:auto}

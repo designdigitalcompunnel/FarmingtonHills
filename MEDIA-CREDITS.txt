@@ -1,0 +1,114 @@
+FARMINGTON HILLS — CONCEPT MEDIA CREDITS
+
+Illustrative stock photos and video under the Pexels License. Stock scenes are illustrative and do not depict verified Farmington Hills locations.
+https://www.pexels.com/license/
+
+Hero videos (trimmed and lightly color adjusted):
+LayG Traveller, Sunlit park with green lawns, trees, and a winding path. https://www.pexels.com/video/peaceful-green-park-in-spring-40461366/
+Ivan Chumak, Leafy trees in a quiet city park. https://www.pexels.com/video/serene-city-park-with-leafy-green-trees-40388873/
+Usman AbdulrasheedGambo, Aerial view of paths through a green park. https://www.pexels.com/video/aerial-view-of-lush-green-park-landscape-30946836/
+
+Stock photos (cropped in the layout and color saturation adjusted):
+gallery-walking: https://www.pexels.com/photo/36170414/
+gallery-play: https://www.pexels.com/photo/39973967/
+gallery-sports: https://www.pexels.com/photo/27394936/
+gallery-picnic: https://www.pexels.com/photo/33859479/
+gallery-gardens: https://www.pexels.com/photo/31979505/
+event-volunteering: https://www.pexels.com/photo/39038090/
+event-programming: https://www.pexels.com/photo/18264558/
+event-baseball: https://www.pexels.com/photo/17724012/
+event-family: https://www.pexels.com/photo/36185107/
+event-courts: https://www.pexels.com/photo/9500160/
+event-picnic: https://www.pexels.com/photo/9989699/
+event-gardening: https://www.pexels.com/photo/5827999/
+event-maintenance: https://www.pexels.com/photo/34796869/
+event-planning: https://www.pexels.com/photo/30632263/
+event-news: https://www.pexels.com/photo/26065549/
+community-cleanup: https://www.pexels.com/photo/39037911/
+community-play: https://www.pexels.com/photo/37444001/
+community-courts: https://www.pexels.com/photo/34445477/
+community-garden: https://www.pexels.com/photo/5029923/
+community-walk: https://www.pexels.com/photo/34861850/
+community-baseball: https://www.pexels.com/photo/9716294/
+community-rest: https://www.pexels.com/photo/14726353/
+community-outdoors: https://www.pexels.com/photo/9269977/
+guide-visit: https://www.pexels.com/photo/10474664/
+guide-rentals: https://www.pexels.com/photo/10023991/
+guide-stadium: https://www.pexels.com/photo/37007746/
+support-donate: https://www.pexels.com/photo/33674641/
+support-volunteer: https://www.pexels.com/photo/36713507/
+support-partner: https://www.pexels.com/photo/36597594/
+park-veterans: https://www.pexels.com/photo/30760356/
+park-zussman: https://www.pexels.com/photo/26546945/
+park-pope: https://www.pexels.com/photo/20879035/
+park-holbrook: https://www.pexels.com/photo/19814331/
+park-salam: https://www.pexels.com/photo/14747935/
+park-garrett: https://www.pexels.com/photo/37047762/
+
+
+Original City logo: supplied RFP. Service diagrams and icon illustrations: created for this concept.
+
+ADDED PHOTO SELECTIONS — Pexels License (illustrative, not verified local photographs).
+Remote photos load from Pexels; local concept illustrations are provided as an offline fallback.
+index.html — meetings and agendas: https://www.pexels.com/photo/6949523/
+index.html — planning and development: https://www.pexels.com/photo/3862135/
+index.html — city news and public notices: https://www.pexels.com/photo/7439132/
+index.html — city services: https://www.pexels.com/photo/5588212/
+index.html — government: https://www.pexels.com/photo/6340630/
+index.html — explore: original template licensed Pexels photograph; https://www.pexels.com/photo/10474664/
+index.html — report a concern: https://www.pexels.com/photo/7709287/
+index.html — careers: https://www.pexels.com/photo/5439152/
+index.html — staff resources: https://www.pexels.com/photo/9301288/
+services.html — resident services: https://www.pexels.com/photo/9500155/
+services.html — online payments: https://www.pexels.com/photo/6963001/
+services.html — permits and inspections: https://www.pexels.com/photo/8961295/
+services.html — meetings and records: https://www.pexels.com/photo/18999201/
+services.html — public safety: https://www.pexels.com/photo/34136293/
+services.html — parks and recreation: original template licensed Pexels photograph; https://www.pexels.com/photo/26546945/
+services.html — report a concern: https://www.pexels.com/photo/8867440/
+
+
+MEDIA REFRESH — new online selections
+All stock imagery is illustrative; it is not verified to depict Farmington Hills.
+New photographs are remote references; original local fallbacks remain available.
+The video download endpoints may not permit browser playback; bundled video sources follow them.
+Gallery — Wooded walking trail with a railing: https://www.pexels.com/photo/32636623/ | offline fallback: assets/img/gallery-walking.webp
+Gallery — Family walking along a green park pathway: https://www.pexels.com/photo/8914049/ | offline fallback: assets/img/gallery-play.webp
+Gallery — Outdoor basketball court in a public park: https://www.pexels.com/photo/39795158/ | offline fallback: assets/img/gallery-sports.webp
+Gallery — Family enjoying a picnic in a park: https://www.pexels.com/photo/30478360/ | offline fallback: assets/img/gallery-picnic.webp
+Gallery — Volunteer tending a community garden: https://www.pexels.com/photo/39779050/ | offline fallback: assets/img/gallery-gardens.webp
+events — Volunteers organizing a community cleanup: https://www.pexels.com/photo/36713461/ | offline fallback: assets/img/event-volunteering.webp
+events — Family enjoying outdoor recreation together: https://www.pexels.com/photo/8914044/ | offline fallback: assets/img/event-programming.webp
+events — People discussing documents around a conference table: https://www.pexels.com/photo/7433823/ | offline fallback: assets/img/illustration-council.svg
+events — Children playing on a colorful outdoor slide: https://www.pexels.com/photo/19230240/ | offline fallback: assets/img/event-family.webp
+events — Basketball court surrounded by trees: https://www.pexels.com/photo/22427854/ | offline fallback: assets/img/event-courts.webp
+events — Family gathering on a picnic blanket: https://www.pexels.com/photo/11898295/ | offline fallback: assets/img/event-picnic.webp
+events — Volunteers working in a community garden: https://www.pexels.com/photo/39778110/ | offline fallback: assets/img/event-gardening.webp
+events — Workers maintaining a road with safety signs: https://www.pexels.com/photo/9534834/ | offline fallback: assets/img/event-maintenance.webp
+events — Architects reviewing construction plans on site: https://www.pexels.com/photo/29299826/ | offline fallback: assets/img/illustration-file.svg
+events — Person writing notes in a desk calendar: https://www.pexels.com/photo/6172482/ | offline fallback: assets/img/illustration-calendar.svg
+projects — Volunteers collecting litter in a public park: https://www.pexels.com/photo/39037908/ | offline fallback: assets/img/community-cleanup.webp
+projects — Outdoor playground slide in a green park: https://www.pexels.com/photo/17658906/ | offline fallback: assets/img/community-play.webp
+projects — Outdoor basketball court in a tree-lined park: https://www.pexels.com/photo/35160400/ | offline fallback: assets/img/community-courts.webp
+projects — Community garden volunteers working together: https://www.pexels.com/photo/39778154/ | offline fallback: assets/img/community-garden.webp
+projects — Family walking through a park: https://www.pexels.com/photo/7669218/ | offline fallback: assets/img/community-walk.webp
+projects — Coaches watching a youth baseball match: https://www.pexels.com/photo/37792437/ | offline fallback: assets/img/community-baseball.webp
+projects — Quiet park trail beside a river: https://www.pexels.com/photo/31042223/ | offline fallback: assets/img/community-rest.webp
+projects — Tree-lined walking trail in autumn: https://www.pexels.com/photo/40854045/ | offline fallback: assets/img/community-outdoors.webp
+resources — Residents reviewing information on a laptop at home: https://www.pexels.com/photo/6818271/ | offline fallback: assets/img/illustration-grid.svg
+resources — Colleagues reviewing documents in a conference room: https://www.pexels.com/photo/7643871/ | offline fallback: assets/img/illustration-council.svg
+resources — Family walking across a sunny grassy park: https://www.pexels.com/photo/7669114/ | offline fallback: assets/img/resource-explore.webp
+support — Customer support representative working at a laptop: https://www.pexels.com/photo/7709145/ | offline fallback: assets/img/illustration-message.svg
+support — Candidate attending a professional interview: https://www.pexels.com/photo/5439143/ | offline fallback: assets/img/illustration-file.svg
+support — Colleagues working together at a laptop: https://www.pexels.com/photo/5466236/ | offline fallback: assets/img/illustration-house.svg
+City Services — Aerial view of a residential neighborhood: https://www.pexels.com/photo/7937310/ | offline fallback: assets/img/illustration-house.svg
+City Services — Hands using a credit card and laptop for online payment: https://www.pexels.com/photo/10330116/ | offline fallback: assets/img/illustration-wallet.svg
+City Services — Architect in a hard hat reviewing building plans: https://www.pexels.com/photo/7937752/ | offline fallback: assets/img/illustration-file.svg
+City Services — Group discussing documents in a meeting: https://www.pexels.com/photo/7640747/ | offline fallback: assets/img/illustration-council.svg
+City Services — Firefighters checking fire truck equipment: https://www.pexels.com/photo/9710858/ | offline fallback: assets/img/illustration-shield.svg
+City Services — Family enjoying a walk in a public park: https://www.pexels.com/photo/8914041/ | offline fallback: assets/img/service-recreation.webp
+City Services — Customer service representative wearing a headset: https://www.pexels.com/photo/7681286/ | offline fallback: assets/img/illustration-message.svg
+Hero — Aerial view of a suburban neighborhood and park: https://www.pexels.com/video/32103837/ | fallback: assets/img/hero-neighborhood.mp4
+Hero — Trucks driving on a road (slide 2, replaces the volunteers clip): https://www.pexels.com/video/a-trucks-driving-on-the-road-4207959/ | local file: assets/img/hero-road-trucks.mp4 (1920x1080 H.264, muted, transcoded from the 4K Pexels download; poster: hero-road-trucks.webp). Creator: confirm name on the Pexels page before release.
+Hero — Family walking together through a park: https://www.pexels.com/video/8912749/ | fallback: assets/img/hero-spring-park.mp4
+Restored neighborhood fallback: supplied original HPC template, hero-neighborhood.mp4.
